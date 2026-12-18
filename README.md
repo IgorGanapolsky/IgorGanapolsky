@@ -36,6 +36,10 @@ Current focus:
 - 6+ years working in AI and ML
 - Based in Florida, USA
 
+## Developer community
+
+[![CoderCard for @IgorGanapolsky](https://coderlegion.com/codercard/IgorGanapolsky.svg)](https://coderlegion.com/user/IgorGanapolsky?ref=5922&utm_source=codercard&utm_medium=embed)
+
 ## Contact
 
 - Email: [igor@igorganapolsky.com](mailto:igor@igorganapolsky.com)
